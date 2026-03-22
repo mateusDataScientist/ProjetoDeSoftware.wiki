@@ -1,4 +1,4 @@
-Objetivo: este fluxo tem como propósito concretizar por meio do site Figma a sequência de telas criadas para o caso abstrato apresentado no escopo do projeto.
+Objetivo: este fluxo tem como propósito concretizar, com auxílio do software Figma, a sequência de telas criadas para o caso abstrato apresentado no escopo do projeto.
 
 1. Tela de inserção de número de celular do Assinante;
 
