@@ -20,17 +20,17 @@ Objetivo: este fluxo tem como propósito concretizar por meio do site Figma a se
 <img width="1138" height="640" alt="image" src="https://github.com/user-attachments/assets/e2bfe914-9d0f-4ad9-ad83-1572c5e05e07" />
 
 
-5. Tela de escolha dos tipos de frutas suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de frutas;
+5. Tela de escolha dos tipos de frutas suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de frutas no catálogo de produtos da semana atualizado;
 
 <img width="1138" height="636" alt="image" src="https://github.com/user-attachments/assets/a3646900-dda9-4356-bf92-41e13fe2691a" />
 
 
-6. Tela de escolha dos tipos de legumes suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de legumes;
+6. Tela de escolha dos tipos de legumes suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de legumes no catálogo de produtos da semana atualizado;
 
 <img width="1135" height="636" alt="image" src="https://github.com/user-attachments/assets/fce17f0b-8318-45f2-96a5-27079335af2b" />
 
 
-7. Tela de escolha dos tipos de verduras suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de verduras;
+7. Tela de escolha dos tipos de verduras suportado pelo plano selecionado na tela 4 e a quantidade dos respectivos tipos de verduras no catálogo de produtos da semana atualizado;
 
 <img width="1141" height="640" alt="image" src="https://github.com/user-attachments/assets/683c746a-28f9-4679-9967-bf04f69fed75" />
 
