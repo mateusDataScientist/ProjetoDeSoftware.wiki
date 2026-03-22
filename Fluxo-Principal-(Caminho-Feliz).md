@@ -35,7 +35,7 @@ Objetivo: este fluxo tem como propósito concretizar por meio do site Figma a se
 <img width="1141" height="640" alt="image" src="https://github.com/user-attachments/assets/683c746a-28f9-4679-9967-bf04f69fed75" />
 
 
-8. Tela de resumo de assinatura que mostra os tipos e quantidades de frutas, legumes e verduras sumarizados; solicitação de endereço de entrega da cesta de feira;
+8. Tela de resumo de assinatura que mostra os tipos e quantidades de frutas, legumes e verduras sumarizados; e, solicitação de endereço de entrega da cesta de feira;
 
 <img width="1147" height="641" alt="image" src="https://github.com/user-attachments/assets/84b458e0-057f-4de7-9f13-d5e0ee147697" />
 
