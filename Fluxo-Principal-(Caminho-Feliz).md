@@ -54,6 +54,15 @@ Objetivo: este fluxo tem como propósito concretizar, com auxílio do software F
 
 <img width="1140" height="637" alt="image" src="https://github.com/user-attachments/assets/ccb254b7-2a85-483e-858d-424d82a45d9b" />
 
+Diagrama de Classes
+
+<img width="900" height="1600" alt="WhatsApp Image 2026-04-29 at 20 29 13" src="https://github.com/user-attachments/assets/8edc9bff-78b0-4047-bacf-12b88b9c022e" />
+
+Diagrama de Sequência
+
+<img width="1280" height="960" alt="WhatsApp Image 2026-05-01 at 12 32 21 (1)" src="https://github.com/user-attachments/assets/e4190f6a-4277-413f-92f4-c1bab7465bc0" />
+
+<img width="1280" height="960" alt="WhatsApp Image 2026-05-01 at 12 32 21" src="https://github.com/user-attachments/assets/e5aeab46-d4f7-48f5-b3b6-a353b448b6ee" />
 
 
 
